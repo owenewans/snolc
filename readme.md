@@ -1,1 +1,1 @@
-moved to https://github.com/crossloom
+moved to https://github.com/crossloom/crossloom
